@@ -1,0 +1,42 @@
+{
+  "Go": {
+    "train": [
+      "/PATH/TO/DATA/Go/train.parquet"
+    ],
+    "validation": [
+      "/PATH/TO/DATA/Go/validation.parquet"
+    ]
+  },
+  "Java": {
+    "train": [
+      "/PATH/TO/DATA/Java/train.parquet"
+    ],
+    "validation": [
+      "/PATH/TO/DATA/Java/validation.parquet"
+    ]
+  },
+  "Python": {
+    "train": [
+      "/PATH/TO/DATA/Python/train.parquet"
+    ],
+    "validation": [
+      "/PATH/TO/DATA/Python/validation.parquet"
+    ]
+  },
+  "Ruby": {
+    "train": [
+      "/PATH/TO/DATA/Ruby/train.parquet"
+    ],
+    "validation": [
+      "/PATH/TO/DATA/Ruby/validation.parquet"
+    ]
+  },
+  "Rust": {
+    "train": [
+      "/PATH/TO/DATA/Rust/train.parquet"
+    ],
+    "validation": [
+      "/PATH/TO/DATA/Rust/validation.parquet"
+    ]
+  }
+}

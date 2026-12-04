@@ -1,0 +1,56 @@
+{
+  "dataset_id": "Poisoned-Chalice/ICSE-2027-public",
+  "dataset_revision": "main",
+  "models": {
+    "target": {
+      "id": null,
+      "revision": "main"
+    },
+    "general": {
+      "id": "Qwen/Qwen2.5-3B",
+      "revision": "main"
+    },
+    "coder": {
+      "id": "Qwen/Qwen2.5-Coder-3B",
+      "revision": "main"
+    }
+  },
+  "output_root": null,
+  "max_tokens": 4096,
+  "reference_max_tokens": 4096,
+  "dtype": "float16",
+  "shard_size": 32,
+  "smoke_per_class": 12,
+  "smoke_unlabeled_per_language": 4,
+  "expected_validation_rows": null,
+  "seed": 2027,
+  "pca_variance": [
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "pca_C": 0.1,
+  "outer_folds": 5,
+  "cpu_threads": 16,
+  "resource_sample_seconds": 2,
+  "dnn": {
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 256,
+    "max_epochs": 90,
+    "patience": 12,
+    "holdout": 0.15,
+    "dropout": 0.15
+  },
+  "online": false,
+  "eval_split": "validation",
+  "dataset_manifest": null,
+  "hf_cache": null,
+  "storage_limit_gb": 200,
+  "classifiers": [
+    "syntax_length_pca"
+  ],
+  "sample_submission": null,
+  "score_column": "membership_score"
+}

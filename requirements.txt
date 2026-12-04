@@ -1,0 +1,23 @@
+# PyTorch is supplied by the CUDA-compatible base environment. Do not reinstall it.
+transformers
+accelerate
+datasets
+huggingface_hub
+pyarrow
+pandas
+numpy
+tree-sitter
+tree-sitter-go
+tree-sitter-java
+tree-sitter-python
+tree-sitter-ruby
+tree-sitter-rust
+tqdm
+scikit-learn
+scipy
+threadpoolctl
+joblib
+psutil
+nbformat
+ipykernel
+matplotlib
